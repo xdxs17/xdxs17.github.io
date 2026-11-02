@@ -3,6 +3,7 @@
 - **Y. Yu**, D. Lin, et al. A Queueing Theory Based Heterogeneous-aware Energy-sustainable Scheme for Battery-free SWIPT-enabled Sensor Networks. **Under Review** at *IEEE Transactions on Mobile Computing* (TMC).
 - **Y. Yu**, D. Lin, et al. A Cooperative Energy Replenishment Scheduling for MEAPs Using Multi-Agent Deep Reinforcement Learning in BSSNs. **Under Review** at *IEEE Transactions on Mobile Computing* (TMC).
 - **Y. Yu**, B. Shang. When AI Learns in Space: A Communication-Centric Framework for Balancing Training, Inference, and Scarce Orbital Resources. **Under Review** at *IEEE Wireless Communication Magazine* (WCM).
+- B. Shang, Z. Liu, **Y. Yu**,  Y. Yang, H. Zhang, D. Zhai, and M. Tao. Brains in Orbit: A Survey on In-Space Computing and Space-Native Intelligence. **Under Review** at *IEEE Communications Surveys & Tutorials* (COMST).
 
 #### Journal (*Corresponding author, †Co-first author)
 
