@@ -1,0 +1,5 @@
+- **2026** · Started as a joint Ph.D. student in Computer Science at EIT (Ningbo) & USTC.
+- **2026** · One first-author paper accepted by *IEEE JSAC* and one co-first-author paper accepted by *IEEE TMC* (both CCF-A).
+- **2026** · Two papers accepted by *IEEE IoTJ*; one conference paper accepted to *IEEE WCNC 2026* (Kuala Lumpur).
+- **2026** · Received the Outstanding Master's Thesis Award and the Outstanding Graduate Students Award (NCU).
+- **2025** · One invention patent granted and two software copyrights registered.

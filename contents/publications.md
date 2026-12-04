@@ -5,7 +5,7 @@
 - **Y. Yu**, B. Shang. When AI Learns in Space: A Communication-Centric Framework for Balancing Training, Inference, and Scarce Orbital Resources. **Under Review** at *IEEE Wireless Communication Magazine* (WCM).
 - B. Shang, Z. Liu, **Y. Yu**,  Y. Yang, H. Zhang, D. Zhai, and M. Tao. Brains in Orbit: A Survey on In-Space Computing and Space-Native Intelligence. **Under Review** at *IEEE Communications Surveys & Tutorials* (COMST).
 
-#### Journal (*Corresponding author, †Co-first author)
+#### Journal (*Corresponding author, †Co-first author*)
 
 - **Y. Yu**, D. Lin*, et al. Spatial-temporal Fuzzy Logic-Driven Topological Decoupling Mechanism with Balanced Supply and Demand in Data and Energy for BSSN. *IEEE Journal on Selected Areas in Communications* (JSAC), vol. 44, pp. 5105-5121, 2026. (**CCF‑A推荐期刊, 中科院一区Top, IF: 16.8**)
 - W. Luo†, **Y. Yu†**, L. Zeng, D. Lin*, et al. ECAEP: An Energy-efficient Clustering Approach based on Wireless Energy Provision for WSNs. *IEEE Transactions on Mobile Computing* (TMC), vol. 25, no. 8, pp. 13291-13306, 2026. (**CCF‑A推荐期刊, 中科院一区Top, IF: 8.8**)
