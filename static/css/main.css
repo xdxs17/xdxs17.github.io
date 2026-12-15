@@ -719,6 +719,37 @@ ul.interests li:hover {
     color: var(--ink);
 }
 
+/* Paper links inside publication cards */
+.pub-item a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.2rem;
+    font-family: var(--font-sans);
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--accent);
+    background: var(--metric-bg);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 0.14rem 0.62rem;
+    margin-left: 0.25rem;
+    text-decoration: none;
+    vertical-align: 1px;
+    white-space: nowrap;
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.pub-item a:hover {
+    color: var(--accent-ink);
+    background: var(--accent);
+    border-color: var(--accent);
+}
+
+.pub-item a::after {
+    content: "\2197";
+    font-size: 0.85em;
+}
+
 /* Venue badges */
 .venue {
     display: inline-block;

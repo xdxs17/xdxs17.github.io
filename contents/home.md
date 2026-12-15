@@ -12,6 +12,6 @@
 
 - AI/ML for Wireless Network Systems
 - LLM Post-Training (RLHF, Federated Fine-Tuning)
-- AI Accelerators & Inference Acceleration
+- Inference Acceleration
 - AI Infra
 - In-Space Computing
